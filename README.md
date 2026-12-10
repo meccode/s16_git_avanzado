@@ -1,1 +1,3 @@
-"# s16_git_avanzado" 
+"# Laboratorio de Git y GitHub" 
+"" 
+"Practica de ramas, merge y colaboracion." 
